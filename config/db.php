@@ -2,8 +2,8 @@
 $host = 'localhost';
 $port = '5432';
 $dbname = 'rasabihan'; 
-$user = 'postgres1'; 
-$password = 'raiserpostgresql';
+$user = 'postgres'; 
+$password = 'password_user';
 
 $conn = pg_connect("host=$host dbname=$dbname user=$user 
 password=$password"); 
